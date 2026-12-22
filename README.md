@@ -48,7 +48,7 @@ Catalogue display label: **SAVER Verifier Fact Checking**. Canonical routes, res
 
 ## Claude Code installation link
 
-The homepage Integrate section links to the public Claude Code plugin guide. Keep the link and wallet/spending requirements visible together. Installation does not authorize charges; this is a SAVER-managed marketplace, not an Anthropic directory listing. No new runtime, payment or model call is introduced by this static link.
+The homepage Integrate section links to the public Claude Code plugin guide. Keep the link and wallet/spending requirements visible together. Installation does not authorize charges; the guide covers the SAVER-managed marketplace. Saver Verifier is also listed in the Claude plugin directory (published 10 December 2026); the homepage states this. No new runtime, payment or model call is introduced by this static link.
 
 ## Website analytics
 
